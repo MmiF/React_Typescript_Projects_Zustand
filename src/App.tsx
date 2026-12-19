@@ -1,7 +1,9 @@
+import QuizAppContainer from "./components/QuizApp/QuizAppContainer";
+
 function App() {
   return (
     <>
-      <h1>this is From App.tsx</h1>
+      <QuizAppContainer />
     </>
   );
 }
